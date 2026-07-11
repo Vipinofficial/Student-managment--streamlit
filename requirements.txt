@@ -1,14 +1,1 @@
-import streamlit as st
-import json 
-import os
-
-st.set_page_config(
-page_title="Student Management System",
-page_icon="", 
-layout="wide")
-
-st.title("Student Management System")
-st.write("This is a biginner-friendly student management system built with Streamlit. You can add, view, and manage student records easily.")
-
-DATA_FILE= "data.json"
-
+streamlit
